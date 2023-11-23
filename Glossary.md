@@ -14,7 +14,7 @@ This glossary is intended to be a comprehensive, standardized list of **Kyma Lif
 | KCP Kyma CR                  | Kyma CR created in the KCP Cluster                                                           |
 | Kubeconfig Secret            | Secret containing SKR Cluster kubeconfig in the KCP Cluster                                  |
 | Kubernetes Resource Manifest | YAML representing Kubernetes resource                                                        |
-| Kyma CR Status               | Sub-resource of the Kyma CR representing its overall healt                                   |
+| Kyma CR Status               | Sub-resource of the Kyma CR representing its overall health                                   |
 | Kyma Metrics                 | Metrics related to the Kyma CR                                                               |
 | Kyma Module                  | Any Module available in Kyma                                                                 |
 | Mandatory Module             | Module that is enforced to be ran on the SKR Cluster                                         |
