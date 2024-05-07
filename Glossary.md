@@ -41,3 +41,4 @@ This glossary is intended to be a comprehensive, standardized list of **Kyma Lif
 | ------------------------------ | ------------------------- |
 | User | Person using Kyma Modules and running their workload in the SKR Cluster |
 | Module Developer | Person creating Kyma Module for the Users to install in their SKR Clusters |
+| KLM Service Account | test item |
